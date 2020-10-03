@@ -1,15 +1,21 @@
 ### Casos de uso:
-* Login 
+* Login
+
 El usuario puede iniciar sesión ingresando un nick
 * Ver Rooms Disponibles
+
 El usuario puede ver las Rooms disponibles en la aplicación
 * Entrar en una Room
+
 El usuario puede entrar en una Room eligiendo en cual desea ingresar
 * Responder
+
 El usuario puede responder una pregunta y se le suma un punto si es correcta su respuesta
 * Empezar partida
+
 El usuario Owner de una Room puede comenzar la partida
 * Crear Room
+
 El usuario puede crear una Room
 
 ### Diagrama de arquitectura

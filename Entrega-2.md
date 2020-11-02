@@ -1,3 +1,3 @@
 ### Casos de uso:
 
-![](https://i.pinimg.com/originals/ce/0e/73/ce0e730313514815f493984da981dadd.png)
+![](https://i.pinimg.com/564x/bf/fc/44/bffc44a65b3bbdc3580cdbb2623458b2.jpg)

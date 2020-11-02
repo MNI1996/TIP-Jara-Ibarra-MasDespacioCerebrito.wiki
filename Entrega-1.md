@@ -1,5 +1,5 @@
 ### Casos de uso:
-![](https://i.pinimg.com/564x/50/4c/0c/504c0ca8cc03929510ec0ce032bd24fc.jpg)
+![](https://i.pinimg.com/564x/24/ed/19/24ed195e095bd69fc4384bd3b1ff3c07.jpg)
 * Login
 
 El usuario puede iniciar sesión ingresando un nick

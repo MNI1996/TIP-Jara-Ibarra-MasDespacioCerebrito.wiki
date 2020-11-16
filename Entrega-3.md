@@ -1,6 +1,6 @@
 # Casos de Uso
 
-![](https://i.pinimg.com/564x/c5/a4/b8/c5a4b8b5b4b551cf2d5ec0806e7e1e0d.jpg)
+![](https://i.pinimg.com/564x/78/84/84/78848459eaf2a4738a25597750833886.jpg)
 
 ## Login
    Ahora si o si debes logearte para ver las salas y habilitar el perfil
@@ -11,3 +11,9 @@
 ## Responder
    Luego de cierto tiempo se mostrara la respuesta correcta
 
+## Crear Salas
+   Se pueden guardar las categorias seleccionadas
+
+# Nuevo
+
+## Sistema de Ranking

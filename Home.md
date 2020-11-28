@@ -1,7 +1,7 @@
-Welcome to the TIP-Jara-Ibarra-MasDespacioCerebrito wiki!
+Bienvenido/a a la wiki de TIP-Jara-Ibarra-MasDespacioCerebrito!
 
-### Motivations
-We started this project in the context of a global pandemia where we cannot visit our family and friends, trying to entertain and have fun together.
+### Motivaciones
+Empezamos este proyecto en el contexto de una pandemia global, en donde no podíamos visitar a nuestra familia y amigos, intentando crear una alternativa para poder divertirnos juntos.
 
-### Concept
-The main idea is to create a online multiplayer realtime game where the host can create a room and select between some categories to start a question's game based on those categories, the player that get more points in all the rounds will win the game.
+### Concepto
+La idea principal es crear un juego online multijugador en tiempo real en donde un usuario puede crear una sala y elegir entre diferentes categorías, para empezar un juego de preguntas, el jugador que gane mas puntos en todas las rondas, ganará el juego.

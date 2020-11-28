@@ -1,5 +1,5 @@
 # Casos de Uso
-![](https://i.pinimg.com/564x/9f/ff/21/9fff216eb64a765c44c7bb8a2b4b35ef.jpg)
+![](https://i.pinimg.com/564x/d3/e4/7f/d3e47f74fbd040bde988c26c67e00941.jpg)
 
 ## Login
 Rediseño de disposición

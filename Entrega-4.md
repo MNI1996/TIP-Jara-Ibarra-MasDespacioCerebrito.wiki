@@ -2,17 +2,25 @@
 ![](https://i.pinimg.com/564x/9f/ff/21/9fff216eb64a765c44c7bb8a2b4b35ef.jpg)
 
 ## Login
-Rediseño de disposicion
+Rediseño de disposición
+El usuario ahora se tiene que loguear con un usuario y una contraseña.
+Se agregaron validaciones en los campos del login (nombre: mínimo de 3 caracteres y contraseña: mínimo de 6 caracteres)
+Se muestran los errores y se deshabilita el botón de login.
 
+## Registro
+Rediseño de disposición
+El usuario ahora se tiene que registrar con un usuario y contraseña.
+Se agregaron validaciones en los campos de registro(nombre: mínimo de 3 caracteres y contraseñas: mínimo de 6 caracteres y que sean iguales)
+Se muestran los errores y se deshabilita el botón de registro.
+
+## Registro y login
 Se agregó el campo de contraseña y se separo el ingreso del registro de un nuevo usuario
 
-Se agregaron validaciones en los botones de login y registro por si no se cumple los requisitos (nombre: minimo de 3 caracteres y contraseña: minimo de 6 caracteres)
-
 ## Entrar en Salas
-Rediseño de disposicion
+Rediseño de disposición
 
 ## Crear Salas
-Rediseño de disposicion 
+Rediseño de disposición 
 
 Al elegir una categoria esta queda iluminada para señalizar la eleccion
 

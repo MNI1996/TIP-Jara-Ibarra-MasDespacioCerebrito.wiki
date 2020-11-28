@@ -17,4 +17,4 @@ Al elegir una categoria esta queda iluminada para señalizar la eleccion
 Ahora se puede elegir el tiempo limite de cada ronda
 
 ## Responder
-Ahora el usuario durante cada ronda puede elegir una respuesta y "probar" si es la correcta antes de que el tiempo termine
+Ahora el usuario durante cada ronda puede elegir una respuesta y mandarla en cualquier momento, ademas una vez enviada la respuesta el botón de envio y las opciones se bloquean 
